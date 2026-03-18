@@ -1,0 +1,158 @@
+date,description,amount,transaction_type,category,account_name,year,month,auto_category
+2018-01-01,Amazon,-11.11,debit,Shopping,Platinum Card,2018,1,Shopping
+2018-01-02,Thai Restaurant,-24.22,debit,Dining,Silver Card,2018,1,Dining
+2018-01-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,1,Entertainment
+2018-01-05,American Tavern,-25.85,debit,Dining,Silver Card,2018,1,Dining
+2018-01-06,Hardware Store,-18.45,debit,Home Improvement,Silver Card,2018,1,Shopping
+2018-01-08,Gas Company,-45.0,debit,Gas & Fuel,Checking,2018,1,Gas & Fuel
+2018-01-08,Hardware Store,-15.38,debit,Home Improvement,Silver Card,2018,1,Shopping
+2018-01-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,1,Entertainment
+2018-01-10,Phone Company,-89.46,debit,Utilities,Checking,2018,1,Utilities
+2018-01-11,Shell,-34.87,debit,Gas & Fuel,Platinum Card,2018,1,Gas & Fuel
+2018-01-11,Grocery Store,-43.54,debit,Groceries,Platinum Card,2018,1,Shopping
+2018-02-01,Grocery Store,-27.79,debit,Groceries,Platinum Card,2018,2,Shopping
+2018-02-01,Amazon,-11.11,debit,Shopping,Platinum Card,2018,2,Shopping
+2018-02-03,Japanese Restaurant,-57.02,debit,Dining,Platinum Card,2018,2,Dining
+2018-02-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,2,Entertainment
+2018-02-07,Gas Company,-65.0,debit,Gas & Fuel,Checking,2018,2,Gas & Fuel
+2018-02-09,Barbershop,-30.0,debit,Haircut,Platinum Card,2018,2,Other
+2018-02-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,2,Entertainment
+2018-02-10,Bojangles,-10.66,debit,Fast Food,Platinum Card,2018,2,Other
+2018-02-11,Fancy Restaurant,-106.8,debit,Dining,Platinum Card,2018,2,Dining
+2018-02-12,Shell,-36.47,debit,Gas & Fuel,Silver Card,2018,2,Gas & Fuel
+2018-02-12,Phone Company,-89.52,debit,Utilities,Checking,2018,2,Utilities
+2018-03-01,Grocery Store,-32.07,debit,Groceries,Silver Card,2018,3,Shopping
+2018-03-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,3,Shopping
+2018-03-03,Grocery Store,-23.74,debit,Groceries,Silver Card,2018,3,Shopping
+2018-03-04,Grocery Store,-10.69,debit,Groceries,Platinum Card,2018,3,Shopping
+2018-03-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,3,Entertainment
+2018-03-04,BBQ Restaurant,-42.24,debit,Dining,Platinum Card,2018,3,Dining
+2018-03-05,Starbucks,-3.0,debit,Coffee Shops,Platinum Card,2018,3,Other
+2018-03-07,Starbucks,-3.5,debit,Coffee Shops,Platinum Card,2018,3,Other
+2018-03-08,BP,-34.9,debit,Gas & Fuel,Platinum Card,2018,3,Other
+2018-03-08,Gas Company,-52.0,debit,Gas & Fuel,Checking,2018,3,Gas & Fuel
+2018-03-09,Grocery Store,-20.72,debit,Groceries,Platinum Card,2018,3,Shopping
+2018-03-09,Grocery Store,-5.09,debit,Groceries,Platinum Card,2018,3,Shopping
+2018-03-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,3,Entertainment
+2018-03-12,Grocery Store,-19.35,debit,Groceries,Platinum Card,2018,3,Shopping
+2018-03-12,Phone Company,-89.52,debit,Utilities,Checking,2018,3,Utilities
+2018-04-01,Grocery Store,-80.79,debit,Groceries,Platinum Card,2018,4,Shopping
+2018-04-01,Brewing Company,-59.48,debit,Restaurants,Platinum Card,2018,4,Other
+2018-04-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,4,Shopping
+2018-04-02,Grocery Store,-82.36,debit,Groceries,Platinum Card,2018,4,Shopping
+2018-04-02,Hardware Store,-13.89,debit,Home Improvement,Platinum Card,2018,4,Shopping
+2018-04-03,Amazon Video,-6.41,debit,Shopping,Platinum Card,2018,4,Shopping
+2018-04-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,4,Entertainment
+2018-04-06,Chevron,-4.58,debit,Gas & Fuel,Platinum Card,2018,4,Other
+2018-04-06,Tiny Deli,-9.76,debit,Restaurants,Platinum Card,2018,4,Other
+2018-04-08,Irish Pub,-22.0,debit,Restaurants,Platinum Card,2018,4,Dining
+2018-04-09,Blue Sky Market,-6.48,debit,Groceries,Silver Card,2018,4,Groceries
+2018-04-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,4,Entertainment
+2018-04-09,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,4,Gas & Fuel
+2018-04-11,Phone Company,-89.52,debit,Utilities,Checking,2018,4,Utilities
+2018-04-12,Starbucks,-7.0,debit,Coffee Shops,Platinum Card,2018,4,Other
+2018-04-12,Barbershop,-30.0,debit,Haircut,Platinum Card,2018,4,Other
+2018-05-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,5,Shopping
+2018-05-03,Amazon,-49.72,debit,Shopping,Platinum Card,2018,5,Shopping
+2018-05-04,Grocery Store,-42.23,debit,Groceries,Platinum Card,2018,5,Shopping
+2018-05-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,5,Entertainment
+2018-05-05,Bojangles,-7.27,debit,Fast Food,Platinum Card,2018,5,Other
+2018-05-05,Pizza Place,-20.52,debit,Fast Food,Platinum Card,2018,5,Other
+2018-05-06,Hardware Store,-22.37,debit,Home Improvement,Platinum Card,2018,5,Shopping
+2018-05-06,Amazon,-117.69,debit,Shopping,Platinum Card,2018,5,Shopping
+2018-05-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,5,Entertainment
+2018-05-09,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,5,Gas & Fuel
+2018-05-10,Phone Company,-111.18,debit,Utilities,Checking,2018,5,Utilities
+2018-05-11,Grocery Store,-57.32,debit,Groceries,Platinum Card,2018,5,Shopping
+2018-05-12,Liquor Store,-27.77,debit,Alcohol & Bars,Platinum Card,2018,5,Shopping
+2018-05-12,Shell,-33.3,debit,Gas & Fuel,Platinum Card,2018,5,Gas & Fuel
+2018-05-12,Fancy Restaurant,-78.0,debit,Dining,Platinum Card,2018,5,Dining
+2018-06-01,BP,-38.63,debit,Gas & Fuel,Platinum Card,2018,6,Other
+2018-06-01,Grocery Store,-6.11,debit,Groceries,Platinum Card,2018,6,Shopping
+2018-06-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,6,Shopping
+2018-06-03,Italian Restaurant,-65.81,debit,Dining,Platinum Card,2018,6,Dining
+2018-06-04,Grocery Store,-24.12,debit,Groceries,Platinum Card,2018,6,Shopping
+2018-06-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,6,Entertainment
+2018-06-06,Starbucks,-4.0,debit,Coffee Shops,Platinum Card,2018,6,Other
+2018-06-08,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,6,Gas & Fuel
+2018-06-09,Chick-Fil-A,-16.18,debit,Fast Food,Platinum Card,2018,6,Other
+2018-06-09,Grocery Store,-9.56,debit,Groceries,Platinum Card,2018,6,Shopping
+2018-06-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,6,Entertainment
+2018-06-10,Grocery Store,-46.01,debit,Groceries,Platinum Card,2018,6,Shopping
+2018-06-12,Grocery Store,-12.55,debit,Groceries,Platinum Card,2018,6,Shopping
+2018-06-12,Phone Company,-89.46,debit,Utilities,Checking,2018,6,Utilities
+2018-07-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,7,Shopping
+2018-07-02,Movie Theater,-25.0,debit,Entertainment,Silver Card,2018,7,Entertainment
+2018-07-02,American Tavern,-36.44,debit,Dining,Silver Card,2018,7,Dining
+2018-07-04,BP,-34.48,debit,Gas & Fuel,Silver Card,2018,7,Other
+2018-07-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,7,Entertainment
+2018-07-05,Grocery Store,-44.25,debit,Groceries,Silver Card,2018,7,Shopping
+2018-07-06,Amazon Video,-6.41,debit,Shopping,Platinum Card,2018,7,Shopping
+2018-07-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,7,Entertainment
+2018-07-10,Grocery Store,-5.39,debit,Groceries,Silver Card,2018,7,Shopping
+2018-07-10,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,7,Gas & Fuel
+2018-07-11,Phone Company,-89.46,debit,Utilities,Checking,2018,7,Utilities
+2018-08-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,8,Shopping
+2018-08-02,Shell,-40.44,debit,Gas & Fuel,Silver Card,2018,8,Gas & Fuel
+2018-08-03,Grocery Store,-6.27,debit,Groceries,Silver Card,2018,8,Shopping
+2018-08-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,8,Entertainment
+2018-08-06,Amazon,-76.47,debit,Shopping,Platinum Card,2018,8,Shopping
+2018-08-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,8,Entertainment
+2018-08-09,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,8,Gas & Fuel
+2018-08-10,Phone Company,-89.4,debit,Utilities,Checking,2018,8,Utilities
+2018-08-11,Chick-Fil-A,-13.67,debit,Fast Food,Platinum Card,2018,8,Other
+2018-08-11,Valero,-33.66,debit,Gas & Fuel,Platinum Card,2018,8,Other
+2018-09-01,Brewing Company,-47.4,debit,Alcohol & Bars,Platinum Card,2018,9,Other
+2018-09-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,9,Shopping
+2018-09-02,Amazon,-109.83,debit,Shopping,Platinum Card,2018,9,Shopping
+2018-09-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,9,Entertainment
+2018-09-07,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,9,Gas & Fuel
+2018-09-09,Brewing Company,-18.0,debit,Alcohol & Bars,Platinum Card,2018,9,Other
+2018-09-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,9,Entertainment
+2018-09-11,BP,-38.86,debit,Gas & Fuel,Platinum Card,2018,9,Other
+2018-09-11,Grocery Store,-7.87,debit,Groceries,Platinum Card,2018,9,Shopping
+2018-09-12,Grocery Store,-47.16,debit,Groceries,Platinum Card,2018,9,Shopping
+2018-09-12,Phone Company,-89.4,debit,Utilities,Checking,2018,9,Utilities
+2018-10-01,Starbucks,-3.0,debit,Coffee Shops,Platinum Card,2018,10,Other
+2018-10-01,Credit Card Payment,-128.12,debit,Debt Repayment,Checking,2018,10,Other
+2018-10-01,Grocery Store,-15.66,debit,Groceries,Platinum Card,2018,10,Shopping
+2018-10-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,10,Shopping
+2018-10-02,Credit Card Payment,-124.03,debit,Debt Repayment,Checking,2018,10,Other
+2018-10-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,10,Entertainment
+2018-10-06,American Tavern,-27.0,debit,Dining,Silver Card,2018,10,Dining
+2018-10-08,Shell,-38.06,debit,Gas & Fuel,Silver Card,2018,10,Gas & Fuel
+2018-10-08,Hardware Store,-80.65,debit,Home Improvement,Silver Card,2018,10,Shopping
+2018-10-08,Hardware Store,-31.2,debit,Home Improvement,Silver Card,2018,10,Shopping
+2018-10-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,10,Entertainment
+2018-10-09,Amazon,-19.98,debit,Shopping,Platinum Card,2018,10,Shopping
+2018-10-09,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,10,Gas & Fuel
+2018-10-10,Grocery Store,-53.68,debit,Groceries,Silver Card,2018,10,Shopping
+2018-10-11,Phone Company,-89.4,debit,Utilities,Checking,2018,10,Utilities
+2018-11-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,11,Shopping
+2018-11-03,Pizza Place,-23.66,debit,Fast Food,Platinum Card,2018,11,Other
+2018-11-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,11,Entertainment
+2018-11-05,Shell,-36.51,debit,Gas & Fuel,Platinum Card,2018,11,Gas & Fuel
+2018-11-06,Amazon,-53.95,debit,Shopping,Platinum Card,2018,11,Shopping
+2018-11-06,Gas Company,-30.0,debit,Gas & Fuel,Checking,2018,11,Gas & Fuel
+2018-11-08,Grocery Store,-5.64,debit,Groceries,Platinum Card,2018,11,Shopping
+2018-11-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,11,Entertainment
+2018-11-10,Brewing Company,-27.0,debit,Alcohol & Bars,Platinum Card,2018,11,Other
+2018-11-10,Chick-Fil-A,-14.19,debit,Fast Food,Platinum Card,2018,11,Other
+2018-11-10,Food Truck,-24.4,debit,Groceries,Platinum Card,2018,11,Dining
+2018-11-12,Grocery Store,-10.18,debit,Groceries,Platinum Card,2018,11,Shopping
+2018-11-12,American Tavern,-22.33,debit,Dining,Silver Card,2018,11,Dining
+2018-12-01,Grocery Store,-5.64,debit,Groceries,Silver Card,2018,12,Shopping
+2018-12-01,Brunch Restaurant,-8.0,debit,Dining,Silver Card,2018,12,Dining
+2018-12-01,Amazon,-13.13,debit,Shopping,Platinum Card,2018,12,Shopping
+2018-12-03,BP,-30.03,debit,Gas & Fuel,Silver Card,2018,12,Other
+2018-12-04,Starbucks,-3.0,debit,Coffee Shops,Silver Card,2018,12,Other
+2018-12-04,Latin Restaurant,-20.65,debit,Dining,Platinum Card,2018,12,Dining
+2018-12-04,Netflix,-11.76,debit,Entertainment,Platinum Card,2018,12,Entertainment
+2018-12-06,Grocery Store,-21.38,debit,Groceries,Platinum Card,2018,12,Shopping
+2018-12-06,Grocery Store,-13.48,debit,Groceries,Platinum Card,2018,12,Shopping
+2018-12-06,Gas Company,-40.0,debit,Gas & Fuel,Checking,2018,12,Gas & Fuel
+2018-12-07,Barbershop,-30.0,debit,Haircut,Platinum Card,2018,12,Other
+2018-12-08,Grocery Store,-12.64,debit,Groceries,Platinum Card,2018,12,Shopping
+2018-12-09,Spotify,-10.69,debit,Entertainment,Platinum Card,2018,12,Entertainment
+2018-12-11,Brunch Restaurant,-10.29,debit,Dining,Platinum Card,2018,12,Dining
+2018-12-12,Phone Company,-89.54,debit,Utilities,Checking,2018,12,Utilities
